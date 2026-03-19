@@ -19,9 +19,8 @@ These projects are perfect for beginners who want to build a solid foundation in
 5. **Username Generator** – Combine first and last name to create a username.
 6. **Simple Chatbot** – Ask the user how they are feeling and respond accordingly.
 7. **Word Cleaner** – Replace spaces in a sentence with underscores.
-8. **Password Strength Checker** – Check the length of a password.
-9. **Email Creator** – Generate an email address using name and surname.
-10. **Mad Libs Game** – Create a fun sentence by asking the user for random words.
+8. **Email Creator** – Generate an email address using name and surname.
+
 
 ## How to Run
 
